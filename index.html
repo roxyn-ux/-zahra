@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Zahra</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#ffffff;
+overflow-x:hidden;
+font-family:'Caveat',cursive;
+color:#CACD7D;
+}
+
+audio{
+display:none;
+}
+
+.container{
+width:min(900px,90%);
+margin:auto;
+padding:120px 0;
+}
+
+.letter{
+font-size:40px;
+line-height:56px;
+font-weight:400;
+white-space:pre-line;
+}
+
+.reveal{
+opacity:0;
+transform:translateY(80px);
+transition:all 1.5s ease;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+/* Sakura */
+
+.sakura{
+position:fixed;
+top:-50px;
+pointer-events:none;
+z-index:1;
+animation-name:fall;
+animation-timing-function:linear;
+animation-iteration-count:infinite;
+opacity:.75;
+}
+
+@keyframes fall{
+
+0%{
+transform:
+translateY(-80px)
+rotate(0deg);
+}
+
+100%{
+transform:
+translateY(110vh)
+rotate(360deg);
+}
+
+}
+
+/* Tulip Ending */
+
+.tulip-section{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+}
+
+.tulip-wrapper{
+width:300px;
+height:420px;
+animation:bloom 5s ease-in-out infinite alternate;
+}
+
+@keyframes bloom{
+
+from{
+transform:scale(.95);
+}
+
+to{
+transform:scale(1.05);
+}
+
+}
+
+.end-text{
+margin-top:40px;
+font-size:28px;
+line-height:40px;
+text-align:center;
+}
+
+</style>
+
+</head>
+<body>
+
+<audio autoplay loop=>
+<source src="banda neira.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+<div class="letter reveal">
+
+hai zahra, i nak luah sesuatu yang i dah lama pendam. i nak luah rindu i dekat you, segala apa yang ada dalam diri i.
+
+ waktu i lepaskan you dulu, i tak boleh fikir dengan baik. i tak tahu kenapa i buat macam tu. bila i lepaskan you, hari hari i fikir, itulah benda paling menyesal i buat. bila i menyesal, macam macam i fikir untuk dapatkan you balik, tapi peluang untuk dapatkan you balik dah terlalu kecil, terlalu susah nak dapatkan you semula. sebab you pun dah ada pilihan hati you sendiri, ada yang lebih baik dari i, lagi bagus dari i, lagi pandai, pendirian yang bagus, pemikiran yang matang. dia beruntung,
+
+ beruntung sebab dapat you, 
+
+beruntung sebab you pilih dia. 
+
+i hari hari cuba, cuba jadi lebih baik, pendirian yang bagus, matang. sampaikan i hilangkan semua sifat buruk i dulu, untuk jadi lagi better dari dulu. walaupun i tahu you takkan pandang perubahan i. i dah meningkat dewasa, makin meningkat dewasa makin banyak i fikir, macam mana i nak berjaya. 
+
+adakala berjaya yang i bayangkan tu, i selalu selitkan diri you, 
+
+andai kata i berjaya waktu tu, kaya, i mesti nak bahagiakan you.
+
+ you lah cinta pertama i, you lah yang ajar i macam macam, you lah yang perbaiki diri i. i rindu you.
+
+ i rindu nak panggil you jelita, 
+
+itulah nama yang paling istimewa sekali. i masih ingat, favourite food you, tarikh birthday you, sampaikan pass i still kekalkan tarikh birthday you, favourite drink you. tempat first date kita, tarikh kita kenal, everything.
+
+ andai kata kalau i diberi peluang, i rasa nak kenal you semula, dengan versi diri kita yang baru. i nak rasa balik mula mula kita kenal, i nak create balik memories kita. 
+
+this year you spm kan ? goodluck, jawab elok elok. i yakin you boleh jawab, you confident, i lagi confident. keep strong, jangan banyak stress. banyakkan doa, solat. jaga diri. 
+
+all i can do is support you and admire you from afar, silently.
+
+</div>
+
+</div>
+
+<div class="tulip-section reveal">
+
+<div class="tulip-wrapper">
+
+<svg viewBox="0 0 300 420" xmlns="http://www.w3.org/2000/svg">
+
+<path d="M150 390 L150 190"
+stroke="#89A96B"
+stroke-width="8"
+fill="none"/>
+
+<path d="M120 250
+C80 180 90 120 130 80
+C145 110 150 135 150 180
+C150 135 155 110 170 80
+C210 120 220 180 180 250 Z"
+fill="#CACD7D"/>
+
+<path d="M110 260
+C70 210 60 150 100 100
+C120 140 125 180 120 260 Z"
+fill="#D8DCA0"/>
+
+<path d="M190 260
+C230 210 240 150 200 100
+C180 140 175 180 190 260 Z"
+fill="#D8DCA0"/>
+
+<path d="M150 300
+C120 270 105 250 90 220"
+stroke="#89A96B"
+stroke-width="5"
+fill="none"/>
+
+<path d="M150 300
+C180 270 195 250 210 220"
+stroke="#89A96B"
+stroke-width="5"
+fill="none"/>
+
+</svg>
+
+</div>
+
+</div>
+
+<script>
+
+const revealElements =
+document.querySelectorAll('.reveal');
+
+function reveal(){
+
+revealElements.forEach(el=>{
+
+const top =
+el.getBoundingClientRect().top;
+
+if(top < window.innerHeight-100){
+
+el.classList.add('active');
+
+}
+
+});
+
+}
+
+window.addEventListener('scroll',reveal);
+
+reveal();
+
+/* Sakura SVG */
+
+function createPetal(){
+
+const petal =
+document.createElementNS(
+"http://www.w3.org/2000/svg",
+"svg"
+);
+
+petal.setAttribute("viewBox","0 0 50 50");
+
+petal.classList.add("sakura");
+
+petal.style.left =
+Math.random()*100+"vw";
+
+petal.style.width =
+10+Math.random()*18+"px";
+
+petal.style.animationDuration =
+8+Math.random()*8+"s";
+
+petal.innerHTML=`
+<path
+d="M25 5
+C35 10 45 20 40 30
+C35 40 25 45 25 45
+C25 45 15 40 10 30
+C5 20 15 10 25 5Z"
+fill="#EEDFCF"/>
+`;
+
+document.body.appendChild(petal);
+
+setTimeout(()=>{
+petal.remove();
+},17000);
+
+}
+
+setInterval(createPetal,900);
+
+</script>
+
+</body>
+</html>
